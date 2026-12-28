@@ -97,3 +97,4 @@ If a ticket remains open continuously across several days, each intervening full
 Labor hours represent **person-hours**, not asset downtime:
 - If 2 technicians work together on the same ticket for 3 hours and both log their labor entries, the ticket records $3 + 3 = 6$ total documented person-hours.
 - If a technician logs into multiple maintenance tickets concurrently, the hours for each ticket are calculated independently according to their respective logged entries.
+
